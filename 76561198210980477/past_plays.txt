@@ -1,0 +1,16 @@
+
+全球物流
+{
+  color_main = ff342b;
+  color_secondary = 3f89ff;
+  icon = clogo_06_front;
+  country = US;
+}
+
+cswpf Global Trans
+{
+  color_main = ff342b;
+  color_secondary = 3f89ff;
+  icon = clogo_06_front;
+  country = CN;
+}
